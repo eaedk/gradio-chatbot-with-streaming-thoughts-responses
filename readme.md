@@ -157,12 +157,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [Report Bug](https://github.com/eaedk/gradio-chatbot-with-streaming-thoughts-responses/issues) · [Request Feature](https://github.com/eaedk/gradio-chatbot-with-streaming-thoughts-responses/issues) · [Contribute](https://github.com/eaedk/gradio-chatbot-with-streaming-thoughts-responses/pulls)
 
 </div>
-
-This README provides:
-- Engaging visuals with badges and images
-- Clear installation instructions
-- Technical explanations with architecture diagrams
-- Multiple use cases and applications
-- Contribution guidelines
-- Professional formatting with emojis and sections
-- Links to further resources
