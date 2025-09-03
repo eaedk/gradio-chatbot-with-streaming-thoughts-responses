@@ -143,11 +143,11 @@ def user_message(msg: str, history: list) -> tuple[str, list]:
 
 # Create the Gradio interface
 with gr.Blocks(theme=gr.themes.Citrus(), fill_height=True) as demo:
-    gr.Markdown("# Chat with Gemini 2.0 Flash and See its Thoughts 💭")
+    gr.Markdown("# Chat with Gemini 2.5 Flash and See its Thoughts 💭")
 
     chatbot = gr.Chatbot(
         type="messages",
-        label="Gemini2.0 'Thinking' Chatbot",
+        label="Gemini2.5 'Thinking' Chatbot",
         render_markdown=True,
         scale=1,
         avatar_images=(None,"https://lh3.googleusercontent.com/oxz0sUBF0iYoN4VvhqWTmux-cxfD1rxuYkuFEfm1SFaseXEsjjE4Je_C_V3UQPuJ87sImQK3HfQ3RXiaRnQetjaZbjJJUkiPL5jFJ1WRl5FKJZYibUA=w214-h214-n-nu")
